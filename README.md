@@ -1,16 +1,16 @@
-## Hi there 👋
+# Marius Sabau
 
-<!--
-**marius-sabau/marius-sabau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data and enterprise architect with 25 years in data platforms, most of them at Oracle, leading modernization, cloud integration and AI readiness programs.
 
-Here are some ideas to get you started:
+I help teams answer one question: where is your source of truth, and can you prove it?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Working with:** Oracle Database and Fusion, Databricks and Unity Catalog, AWS, OCI, SQL, Python
+
+**Certifications:** AWS Solutions Architect Associate, OCI 2026 Enterprise AI Professional, Oracle Certified Professional
+
+**Repos here**
+- data-platform-metadata-export: read-only metadata exports for Oracle, Databricks and Fusion
+- More coming: a Databricks lakehouse build, an AWS migration landing zone, a small GenAI demo
+
+Website: https://mariussabau.com
+LinkedIn: https://www.linkedin.com/in/marius-sabau-1088
