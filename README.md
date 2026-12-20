@@ -1,6 +1,6 @@
 # Marius Sabau
 
-Data and enterprise architect with 25 years in data platforms, most of them at Oracle, leading modernization, cloud integration and AI readiness programs.
+Data and enterprise architect with 25 years in data platforms,  leading modernization, cloud integration and AI readiness programs.
 
 I help teams answer one question: where is your source of truth, and can you prove it?
 
